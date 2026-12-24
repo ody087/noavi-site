@@ -13,7 +13,7 @@ def page(path, title, desc, body):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="https://noavi.live/assets/app-icon.png">
-<meta name="theme-color" content="#060718">
+<meta name="theme-color" content="#0A0C0A">
 <link rel="icon" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css">
@@ -53,7 +53,7 @@ def card(icon, title, text):
     return f'<div class="card"><div class="ic"><svg viewBox="0 0 24 24">{ICONS[icon]}</svg></div><h3>{title}</h3><p>{text}</p></div>'
 
 APPLE = '<svg width="26" height="26" viewBox="0 0 24 24" fill="#0B0D33"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.4-4.2zM14 5.3c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>'
-PLAY = '<svg width="24" height="26" viewBox="0 0 24 26"><path d="M1 1l13 12L1 25z" fill="#18B4FF"/><path d="M1 1l17 9.5-4 2.5z" fill="#5B2BFF"/><path d="M1 25l17-9.5-4-2.5z" fill="#E21CFF"/><path d="M18 10.5l4.5 2.5-4.5 2.5-4-2.5z" fill="#FF2BC2"/></svg>'
+PLAY = '<svg width="24" height="26" viewBox="0 0 24 26"><path d="M1 1l13 12L1 25z" fill="#85C742"/><path d="M1 1l17 9.5-4 2.5z" fill="#4E9A22"/><path d="M1 25l17-9.5-4-2.5z" fill="#B5EB7A"/><path d="M18 10.5l4.5 2.5-4.5 2.5-4-2.5z" fill="#3F8A17"/></svg>'
 
 # ---------- home ----------
 page("index.html", "NOAVI — Go live, connect, and celebrate together",
