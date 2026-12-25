@@ -14,13 +14,13 @@ def page(path, title, desc, body):
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="https://noavi.live/assets/app-icon.png">
 <meta name="theme-color" content="#0A0C0A">
-<link rel="icon" href="/assets/favicon.png">
+<link rel="icon" href="/assets/favicon.png?v=4" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css?v=3">
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="/" aria-label="NOAVI home"><img class="i" src="/assets/icon.png" alt=""><img class="w" src="/assets/wordmark.png" alt="NOAVI"></a>
+  <a class="brand" href="/" aria-label="NOAVI home"><img class="i" src="/assets/icon.png" alt=""><img class="w" src="/assets/wordmark.png?v=4" alt="NOAVI"></a>
   <nav class="links"><a href="/#features">Features</a><a href="/rules.html">Community rules</a><a href="/support.html">Support</a></nav>
 </header>
 {body}
@@ -62,7 +62,7 @@ f"""
 <main>
 <div class="hero wrap">
   <img class="logo" src="/assets/icon.png" alt="">
-  <img class="word" src="/assets/wordmark.png" alt="NOAVI">
+  <img class="word" src="/assets/wordmark.png?v=4" alt="NOAVI">
   <h1>Go live. Connect. <span>Celebrate together.</span></h1>
   <p class="lead">NOAVI is a clean, family-friendly live streaming community. Go live, join video and audio parties, battle in PKs and support your favorite hosts with gifts.</p>
   <div class="stores">
