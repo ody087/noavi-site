@@ -31,6 +31,7 @@ def page(path, title, desc, body):
       <a href="/privacy.html">Privacy Policy</a>
       <a href="/terms.html">Terms of Service</a>
       <a href="/rules.html">Community Rules</a>
+      <a href="/child-safety.html">Child Safety</a>
       <a href="/delete-account.html">Delete account</a>
       <a href="/support.html">Support</a>
     </div>
@@ -231,6 +232,53 @@ f"""
   <li>Lives and posts are checked automatically. Breaking the rules can end your live, suspend or ban your account.</li>
 </ul></div>
 <p>See something wrong? Tap <b>Report</b> on the live, profile or message, or email <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
+</main>
+""")
+
+# ---------- child safety ----------
+page("child-safety.html", "Child Safety Standards — NOAVI", "NOAVI's standards against child sexual abuse and exploitation (CSAE).",
+f"""
+<main class="doc">
+<h1>Child Safety Standards</h1>
+<p class="updated">Last updated: {UPDATED}</p>
+<p>NOAVI has zero tolerance for child sexual abuse and exploitation (CSAE), including child sexual abuse material (CSAM), grooming, sextortion, and any sexual content involving a minor. These standards apply to every live, voice room, message, post, profile and gift on NOAVI.</p>
+
+<h2>Who can use NOAVI</h2>
+<ul>
+  <li>NOAVI is for adults only. You must be 18 or older to create an account or appear on camera.</li>
+  <li>Hosts must pass an identity check before they can cash out earnings.</li>
+  <li>Accounts that appear to belong to a minor are suspended until the age is confirmed.</li>
+</ul>
+
+<h2>What is never allowed</h2>
+<ul>
+  <li>Any sexual or sexualized content involving a minor, real or fictional.</li>
+  <li>Sharing, requesting or linking to CSAM.</li>
+  <li>Grooming: contacting a minor to build trust for sexual purposes, or asking anyone to move a conversation off NOAVI for that purpose.</li>
+  <li>Sextortion, or offering coins, gifts or money in exchange for sexual content.</li>
+</ul>
+
+<h2>How we prevent and detect it</h2>
+<ul>
+  <li>Lives, images and posts are checked automatically for nudity and sexual content.</li>
+  <li>Links and phone numbers are blocked in chat and messages.</li>
+  <li>Our moderators review reports and can end a live, remove content and ban accounts at once.</li>
+</ul>
+
+<h2>How to report</h2>
+<p>In the app, tap <b>Report</b> on any live, profile or message and choose <b>Someone under 18</b> or <b>Sexual content</b>. You can also block the user. You can email us at <a href="mailto:contactjulot@gmail.com">contactjulot@gmail.com</a>. Reports about child safety are reviewed first.</p>
+
+<h2>What we do</h2>
+<ul>
+  <li>Remove the content and permanently ban the accounts involved.</li>
+  <li>Keep the evidence needed by law enforcement.</li>
+  <li>Report apparent CSAM to the National Center for Missing &amp; Exploited Children (NCMEC) and to the relevant regional and national authorities, as the law requires.</li>
+  <li>Cooperate with law enforcement requests.</li>
+</ul>
+
+<h2>Child safety contact</h2>
+<p>Our designated point of contact for child safety and CSAM prevention is reachable at <a href="mailto:contactjulot@gmail.com">contactjulot@gmail.com</a>.</p>
+<p>If a child is in immediate danger, contact your local emergency services first.</p>
 </main>
 """)
 
