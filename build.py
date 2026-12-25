@@ -16,7 +16,7 @@ def page(path, title, desc, body):
 <meta name="theme-color" content="#0A0C0A">
 <link rel="icon" href="/assets/favicon.png?v=4" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=5">
 </head>
 <body>
 <header class="nav">
