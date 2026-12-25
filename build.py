@@ -20,7 +20,7 @@ def page(path, title, desc, body):
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="/" aria-label="NOAVI home"><img class="i" src="/assets/icon.png" alt=""><img class="w" src="/assets/wordmark.png?v=4" alt="NOAVI"></a>
+  <a class="brand" href="/" aria-label="NOAVI home"><img class="i" src="/assets/icon.png?v=6" alt=""><img class="w" src="/assets/wordmark.png?v=6" alt="NOAVI"></a>
   <nav class="links"><a href="/#features">Features</a><a href="/rules.html">Community rules</a><a href="/support.html">Support</a></nav>
 </header>
 {body}
@@ -61,8 +61,8 @@ page("index.html", "NOAVI — Go live, connect, and celebrate together",
 f"""
 <main>
 <div class="hero wrap">
-  <img class="logo" src="/assets/icon.png" alt="">
-  <img class="word" src="/assets/wordmark.png?v=4" alt="NOAVI">
+  <img class="logo" src="/assets/icon.png?v=6" alt="">
+  <img class="word" src="/assets/wordmark.png?v=6" alt="NOAVI">
   <h1>Go live. Connect. <span>Celebrate together.</span></h1>
   <p class="lead">NOAVI is a clean, family-friendly live streaming community. Go live, join video and audio parties, battle in PKs and support your favorite hosts with gifts.</p>
   <div class="stores">
